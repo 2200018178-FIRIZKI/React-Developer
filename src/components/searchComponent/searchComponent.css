@@ -1,0 +1,27 @@
+.search{
+    position: relative;
+    width: 50%;
+}
+
+.search__input{
+    border: 1px var(--tertiary-03) solid;
+    border-radius: 4rem;
+    width: 100%;
+    padding: 1rem 3rem 1rem 3rem;
+    outline: none;
+    font-size: var(--body-sm);
+    color: var(--tertiary-03);
+}
+
+.search__icon{
+    position: absolute;
+    top: 0.2rem;
+    left: 1.5rem;
+    color: var(--tertiary-03);
+}
+
+@media only screen and (max-width: 600px) {
+    .search{
+        width: 100%;
+    }
+}

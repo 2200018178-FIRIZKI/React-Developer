@@ -1,0 +1,18 @@
+.header__icon--theme {
+    justify-self: end;
+}
+
+.header__button--lang{
+    color: var(--white);
+}
+
+.header__button--logout{
+    color: var(--white);
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.header__icon--logout:hover{
+    color: var(--secondary-03);
+}

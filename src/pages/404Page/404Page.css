@@ -1,0 +1,20 @@
+.errorPage{
+    position: absolute;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    flex-direction: column;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+}
+
+.errorPage__title::before{
+    font-size: calc(var(--display-xl) + 14px);
+    color: var(--secondary-03);
+    content: "404";
+}
+
+.errorPage__p{
+    color: var(--tertiary-02);
+}

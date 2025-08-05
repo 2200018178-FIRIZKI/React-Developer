@@ -1,0 +1,11 @@
+.section_title--modFornote{
+    flex: 100%;
+}
+
+.link__title{
+    color: var(--secondary-02);
+}
+
+.link__title:hover{
+    color: var(--secondary-03);
+}
